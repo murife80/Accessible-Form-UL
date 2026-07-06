@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible-Form-Ul</title>
+    <link rel="stylesheet" href="style.css">
+     </head>
+<body>
+    <div class="form-container">
+        <form aria-label= "Profile Setup Form">
+        <h2>form Set-up</h2>
+        <label for="full Names">full names</label>
+        <input type="text" id="name" placeholder="your name">
+        <label for ="email">email</label>
+        <input type="email" id="email" value="melvinmuchoi@gmail.com" class="error">
+        <small class="error-text">Email is already in use</small>
+        <label for ="password">Enter password</label>
+        <div class="password-field">
+        <input type="password" id="confirm" value="xxxxxxxxxx">
+        <span class="toggle-eye">👁️</span>
+        <button type="submit">Update Profile</button>
+    <aside class="progress-section">
+        <div class="progress-circle">65%</div>
+        <h3>profile Completeness</h3>
+        <ul>
+            <li class="done">Create Account</li>
+            <li class="done">Update Roadmap progress</li>
+            <li class="done">Setup public Profile</li>
+            <li>Complete your first project</li>
+            </ul>
+    </aside>
+    </form>
+    </div>
+</body>
+</html>
